@@ -1,0 +1,322 @@
+[
+  {
+    "code": "ar",
+    "dir": "rtl",
+    "locale": "ar_SA",
+    "nativeName": "العربية",
+    "brand": "لوحة المفاتيح العربية",
+    "homeLabel": "الرئيسية",
+    "title": "لوحة المفاتيح العربية أونلاين — كتابة سريعة وإملاء صوتي",
+    "description": "اكتب باللغة العربية مباشرة عبر المتصفح باستخدام لوحة مفاتيح ثلاثية الأبعاد تدعم AZERTY و QWERTY والتشكيل والإملاء الصوتي والنسخ السريع مجانًا.",
+    "keywords": "لوحة المفاتيح العربية, كيبورد عربي أونلاين, لوحة مفاتيح افتراضية, كتابة بالعربية بدون كيبورد, لوحة مفاتيح بالتشكيل, إملاء صوتي عربي",
+    "h1": "لوحة المفاتيح العربية أونلاين",
+    "features": [
+      "دعم تخطيطات AZERTY و QWERTY والترتيب الأبجدي العربي",
+      "إملاء صوتي مباشر بالعربية الفصحى عبر الميكروفون",
+      "صف التشكيل الكامل والحروف الإضافية والأرقام العربية",
+      "نسخ فوري، تحميل ملف نصي، وبحث مباشر في Google و YouTube"
+    ],
+    "faq": [
+      {
+        "q": "كيف أكتب باللغة العربية باستخدام لوحة المفاتيح الافتراضية؟",
+        "a": "انقر على الحروف في لوحة المفاتيح على الشاشة أو اكتب من لوحة مفاتيحك الفعلية مع تفعيل التحويل التلقائي، ثم انسخ النص بنقرة واحدة."
+      },
+      {
+        "q": "هل يمكنني الكتابة بالصوت عبر الميكروفون؟",
+        "a": "نعم، اضغط على زر الميكروفون في لوحة المفاتيح أو شريط المحرر واسمح بالوصول إلى الميكروفون ليُحوَّل كلامك إلى نص مباشرة."
+      },
+      {
+        "q": "هل الأداة مجانية وتحفظ خصوصيتي؟",
+        "a": "نعم، الأداة مجانية بالكامل وتعمل داخل متصفحك مباشرة دون إرسال نصوصك إلى أي خادم."
+      }
+    ]
+  },
+  {
+    "code": "en",
+    "dir": "ltr",
+    "locale": "en_US",
+    "nativeName": "English",
+    "brand": "Online Keyboard",
+    "homeLabel": "Home",
+    "title": "Online Keyboard — Free 3D Virtual QWERTY & Voice Typing",
+    "description": "Type directly in your browser with our free 3D online QWERTY keyboard. Features voice dictation, instant copy, text download, and Google/YouTube search.",
+    "keywords": "online keyboard, virtual keyboard, free online keyboard, english qwerty keyboard, 3d keyboard, voice typing keyboard, on-screen keyboard",
+    "h1": "Free 3D Online Keyboard",
+    "features": [
+      "Full English QWERTY 3D mechanical virtual keyboard",
+      "Built-in voice dictation microphone right on the keyboard",
+      "One-click copy, download text file, and undo support",
+      "Direct search buttons for Google, YouTube, and Translate"
+    ],
+    "faq": [
+      {
+        "q": "How do I use this online virtual keyboard?",
+        "a": "Click the 3D keys on screen or use your physical keyboard, then copy your text or download it as a file with one click."
+      },
+      {
+        "q": "Does this online keyboard support voice typing?",
+        "a": "Yes, press the Mic key on the keyboard or toolbar to dictate English text directly into the editor."
+      },
+      {
+        "q": "Is this tool free and private?",
+        "a": "Yes, it is completely free and runs locally inside your browser without sending your text to any external server."
+      }
+    ]
+  },
+  {
+    "code": "fr",
+    "dir": "ltr",
+    "locale": "fr_FR",
+    "nativeName": "Français",
+    "brand": "Clavier Français",
+    "homeLabel": "Accueil",
+    "title": "Clavier Français en ligne — AZERTY 3D & Dictée vocale",
+    "description": "Écrivez facilement avec notre clavier virtuel français AZERTY 3D gratuit. Inclut tous les accents (é, è, ê, ç, à, œ), dictée vocale et copie rapide.",
+    "keywords": "clavier en ligne, clavier français en ligne, clavier azerty, clavier virtuel gratuit, accents français é è ê ç à, dictée vocale en ligne",
+    "h1": "Clavier Français AZERTY en ligne",
+    "features": [
+      "Clavier français AZERTY complet avec ligne d'accents (é, è, ê, ë, à, â, ç, ù, œ)",
+      "Dictée vocale intégrée par microphone directement sur le clavier",
+      "Copie instantanée, téléchargement en fichier texte et bouton annuler",
+      "Recherche rapide sur Google, YouTube et traduction directe"
+    ],
+    "faq": [
+      {
+        "q": "Comment taper les accents français (é, è, ê, ç, à) en ligne ?",
+        "a": "Une barre dédiée aux caractères accentués français apparaît directement au-dessus du clavier AZERTY. Cliquez simplement sur la lettre souhaitée."
+      },
+      {
+        "q": "La dictée vocale en français est-elle gratuite ?",
+        "a": "Oui, cliquez sur la touche Mic du clavier ou sur le bouton microphone pour dicter votre texte en français directement dans le navigateur."
+      },
+      {
+        "q": "Mes textes restent-ils privés ?",
+        "a": "Oui, tout ce que vous écrivez reste uniquement dans votre navigateur sans être envoyé à un serveur externe."
+      }
+    ]
+  },
+  {
+    "code": "es",
+    "dir": "ltr",
+    "locale": "es_ES",
+    "nativeName": "Español",
+    "brand": "Teclado Español",
+    "homeLabel": "Inicio",
+    "title": "Teclado Español Online — QWERTY 3D con ñ y Voz",
+    "description": "Escribe gratis en tu navegador con nuestro teclado virtual español 3D. Incluye tecla ñ, tildes (á, é, í, ó, ú, ü), dictado por voz y copia rápida.",
+    "keywords": "teclado online, teclado virtual gratis, teclado español online, escribir con ñ y tildes, dictado por voz online, teclado en pantalla",
+    "h1": "Teclado Virtual Online en Español",
+    "features": [
+      "Teclado español QWERTY con ñ y fila de tildes (á, é, í, ó, ú, ü, ¿, ¡)",
+      "Dictado por voz integrado con micrófono en el teclado",
+      "Copia rápida, descarga en .txt y opción de deshacer",
+      "Búsqueda directa en Google, YouTube y traducción"
+    ],
+    "faq": [
+      {
+        "q": "¿Cómo escribir la ñ y las tildes en este teclado online?",
+        "a": "En la parte superior del teclado español encontrarás una fila dedicada con á, é, í, ó, ú, ü, ñ, ¿ y ¡ para insertarlas con un clic."
+      },
+      {
+        "q": "¿Puedo dictar texto por voz en español?",
+        "a": "Sí, pulsa el botón Mic del teclado o de la barra de herramientas para hablar y escribir automáticamente."
+      },
+      {
+        "q": "¿El teclado online es gratuito y seguro?",
+        "a": "Sí, es 100% gratuito, no requiere instalación y todo el texto permanece en tu propio navegador."
+      }
+    ]
+  },
+  {
+    "code": "de",
+    "dir": "ltr",
+    "locale": "de_DE",
+    "nativeName": "Deutsch",
+    "brand": "Deutsche Tastatur",
+    "homeLabel": "Startseite",
+    "title": "Deutsche Online-Tastatur — QWERTZ 3D & Spracheingabe",
+    "description": "Schreiben Sie kostenlos im Browser mit unserer deutschen 3D Online-Tastatur. Mit QWERTZ, Umlauten (ä, ö, ü, ß), Spracheingabe und schnellem Kopieren.",
+    "keywords": "online tastatur, virtuelle tastatur, deutsche tastatur online, qwertz tastatur, umlaute ä ö ü ß, spracheingabe tastatur, bildschirmtastatur",
+    "h1": "Kostenlose Deutsche Online-Tastatur",
+    "features": [
+      "Deutsches QWERTZ-Layout mit Umlauten (ä, ö, ü, ß) und Sonderzeichen",
+      "Integrierte Spracheingabe per Mikrofon direkt auf der Tastatur",
+      "Schnelles Kopieren, Textdownload und Rückgängig-Funktion",
+      "Direkte Suche auf Google, YouTube und Übersetzung"
+    ],
+    "faq": [
+      {
+        "q": "Wie tippe ich ä, ö, ü und ß auf der Online-Tastatur?",
+        "a": "Die Umlaute befinden sich sowohl direkt im deutschen QWERTZ-Layout als auch in der praktischen Sonderzeichenreihe über den Tasten."
+      },
+      {
+        "q": "Funktioniert die Spracheingabe auf Deutsch?",
+        "a": "Ja, klicken Sie auf die Mic-Taste der Tastatur und sprechen Sie, um Text automatisch einzugeben."
+      },
+      {
+        "q": "Ist die Nutzung kostenlos und ohne Anmeldung?",
+        "a": "Ja, die Online-Tastatur funktioniert sofort im Browser ohne Installation oder Konto."
+      }
+    ]
+  },
+  {
+    "code": "it",
+    "dir": "ltr",
+    "locale": "it_IT",
+    "nativeName": "Italiano",
+    "brand": "Tastiera Italiana",
+    "homeLabel": "Home",
+    "title": "Tastiera Italiana Online — QWERTY 3D e Dettatura",
+    "description": "Scrivi gratis dal browser con la nostra tastiera virtuale italiana 3D. Include vocali accentate (à, è, é, ì, ò, ù), dettatura vocale e copia rapida.",
+    "keywords": "tastiera online, tastiera virtuale gratis, tastiera italiana online, accenti italiani à è é ì ò ù, dettatura vocale, tastiera su schermo",
+    "h1": "Tastiera Virtuale Online Italiana",
+    "features": [
+      "Layout italiano QWERTY con barra accenti (à, è, é, ì, ò, ù, €)",
+      "Dettatura vocale integrata direttamente sulla tastiera",
+      "Copia istantanea, download testo e funzione annulla",
+      "Ricerca diretta su Google, YouTube e traduzione"
+    ],
+    "faq": [
+      {
+        "q": "Come scrivere gli accenti italiani (à, è, é, ì, ò, ù) online?",
+        "a": "Sopra la tastiera QWERTY trovi una fila dedicata con tutte le vocali accentate pronte per essere inserite con un clic."
+      },
+      {
+        "q": "Posso dettare con la voce in italiano?",
+        "a": "Sì, premi il tasto Mic sulla tastiera o nella barra degli strumenti per scrivere parlando."
+      },
+      {
+        "q": "La tastiera funziona su telefono e PC?",
+        "a": "Sì, funziona perfettamente su desktop, tablet e smartphone direttamente dal browser."
+      }
+    ]
+  },
+  {
+    "code": "pt",
+    "dir": "ltr",
+    "locale": "pt_PT",
+    "nativeName": "Português",
+    "brand": "Teclado Português",
+    "homeLabel": "Início",
+    "title": "Teclado Português Online — QWERTY 3D com ç e Voz",
+    "description": "Escreva grátis no navegador com nosso teclado virtual português 3D. Inclui tecla ç, acentos (á, ã, â, é, ê, í, ó, õ, ú), ditado por voz e cópia rápida.",
+    "keywords": "teclado online, teclado virtual grátis, teclado português online, teclado com ç e acentos, ditado por voz online, teclado na tela",
+    "h1": "Teclado Virtual Online em Português",
+    "features": [
+      "Layout português QWERTY com ç e barra de acentos (á, ã, â, é, ê, í, ó, õ, ú)",
+      "Ditado por voz integrado com microfone no teclado",
+      "Cópia instantânea, download em .txt e botão desfazer",
+      "Pesquisa direta no Google, YouTube e tradução"
+    ],
+    "faq": [
+      {
+        "q": "Como digitar ç e letras acentuadas no teclado online?",
+        "a": "A barra superior do teclado português oferece acesso direto a á, à, â, ã, é, ê, í, ó, ô, õ, ú e ç com um único clique."
+      },
+      {
+        "q": "O ditado por voz funciona em português?",
+        "a": "Sim, clique na tecla Mic do teclado e fale para transformar sua voz em texto automaticamente."
+      },
+      {
+        "q": "Preciso instalar algum programa?",
+        "a": "Não, tudo funciona diretamente no seu navegador de forma gratuita e privada."
+      }
+    ]
+  },
+  {
+    "code": "tr",
+    "dir": "ltr",
+    "locale": "tr_TR",
+    "nativeName": "Türkçe",
+    "brand": "Türkçe Klavye",
+    "homeLabel": "Ana Sayfa",
+    "title": "Türkçe Klavye Online — 3D Sanal Klavye ve Sesli Yazma",
+    "description": "Tarayıcınızdan ücretsiz 3D Türkçe online klavye ile yazın. Türkçe harfler (ç, ğ, ı, İ, ö, ş, ü), sesli dikte ve tek tıkla kopyalama destekli.",
+    "keywords": "online klavye, sanal klavye, türkçe klavye online, ücretsiz klavye, sesli yazma, ekran klavyesi, ç ğ ı ö ş ü",
+    "h1": "Ücretsiz 3D Online Türkçe Klavye",
+    "features": [
+      "Türkçe karakter destekli QWERTY düzeni (ç, ğ, ı, İ, ö, ş, ü)",
+      "Klavye üzerinde yerleşik sesli dikte mikrofonu",
+      "Anında kopyalama, metin indirme ve geri alma desteği",
+      "Google, YouTube arama ve hızlı çeviri kısayolları"
+    ],
+    "faq": [
+      {
+        "q": "Türkçe harfleri (ç, ğ, ı, ö, ş, ü) nasıl yazabilirim?",
+        "a": "Tüm Türkçe karakterler hem ana klavyede hem de üst kısımdaki hızlı erişim satırında yer alır ve Shift ile büyük İ / I doğru yazılır."
+      },
+      {
+        "q": "Sesli yazma ücretsiz mi?",
+        "a": "Evet, mikrofon düğmesine basıp konuşarak metninizi doğrudan tarayıcıda yazdırabilirsiniz."
+      },
+      {
+        "q": "Metinlerim güvende mi?",
+        "a": "Evet, yazdığınız her şey yalnızca tarayıcınızda yerel olarak işlenir ve dış sunucuya gönderilmez."
+      }
+    ]
+  },
+  {
+    "code": "nl",
+    "dir": "ltr",
+    "locale": "nl_NL",
+    "nativeName": "Nederlands",
+    "brand": "Nederlands Toetsenbord",
+    "homeLabel": "Home",
+    "title": "Nederlands Online Toetsenbord — 3D QWERTY & Spraak",
+    "description": "Typ gratis in je browser met ons Nederlandse 3D online toetsenbord. Inclusief accentenbalk (é, è, ë, ê, ï, ö, ü, €), spraakdictatie en snel kopiëren.",
+    "keywords": "online toetsenbord, virtueel toetsenbord, nederlands toetsenbord online, schermtoetsenbord, spraak typen, gratis toetsenbord",
+    "h1": "Gratis 3D Online Nederlands Toetsenbord",
+    "features": [
+      "Nederlands QWERTY-toetsenbord met accentenbalk (é, è, ë, ê, ï, ö, ü, €)",
+      "Ingebouwde spraakdictatie via de microfoon op het toetsenbord",
+      "Direct kopiëren, tekstbestand downloaden en ongedaan maken",
+      "Direct zoeken op Google, YouTube en vertalen"
+    ],
+    "faq": [
+      {
+        "q": "Hoe typ ik klinkers met accenten zoals é, ë en ï?",
+        "a": "Boven het QWERTY-toetsenbord staat een extra balk met alle veelgebruikte Nederlandse accenttekens en het euroteken."
+      },
+      {
+        "q": "Kan ik met mijn stem typen in het Nederlands?",
+        "a": "Ja, klik op de microfoontoets op het toetsenbord of de werkbalk en spreek om tekst direct in te voeren."
+      },
+      {
+        "q": "Is dit online toetsenbord gratis?",
+        "a": "Ja, je kunt het gratis gebruiken zonder iets te installeren of in te loggen."
+      }
+    ]
+  },
+  {
+    "code": "ru",
+    "dir": "ltr",
+    "locale": "ru_RU",
+    "nativeName": "Русский",
+    "brand": "Русская клавиатура",
+    "homeLabel": "Главная",
+    "title": "Русская клавиатура онлайн — ЙЦУКЕН 3D и голосовой ввод",
+    "description": "Печатайте бесплатно в браузере с нашей русской 3D онлайн клавиатурой. Полная раскладка ЙЦУКЕН с ё, голосовой ввод и быстрое копирование.",
+    "keywords": "онлайн клавиатура, виртуальная клавиатура, русская клавиатура онлайн, йцукен клавиатура, голосовой ввод, экранная клавиатура",
+    "h1": "Бесплатная русская 3D онлайн клавиатура",
+    "features": [
+      "Полная русская раскладка ЙЦУКЕН с ё, знаками и символами (₽, €, «»)",
+      "Голосовой ввод через микрофон прямо на клавиатуре",
+      "Мгновенное копирование, сохранение в .txt и кнопка отмены",
+      "Быстрый поиск в Google, YouTube и перевод текста"
+    ],
+    "faq": [
+      {
+        "q": "Как печатать на русской онлайн клавиатуре?",
+        "a": "Нажимайте на 3D-клавиши на экране или используйте свою физическую клавиатуру, а затем скопируйте текст одним нажатием."
+      },
+      {
+        "q": "Работает ли голосовой ввод на русском языке?",
+        "a": "Да, нажмите на кнопку микрофона на клавиатуре или панели инструментов и начните говорить — текст появится автоматически."
+      },
+      {
+        "q": "Сохраняется ли конфиденциальность текста?",
+        "a": "Да, ввод выполняется полностью локально в вашем браузере и не отправляется на сторонние серверы."
+      }
+    ]
+  }
+]

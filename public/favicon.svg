@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Clavier Arabe Pro">
+  <defs>
+    <linearGradient id="rgbBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff3b3b" />
+      <stop offset="28%" stop-color="#ffd500" />
+      <stop offset="52%" stop-color="#22e55c" />
+      <stop offset="76%" stop-color="#00e5ff" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+    <linearGradient id="keyFace" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0b1120" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer RGB keyboard glow frame -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#rgbBorder)" />
+  <!-- Inner matte 3D keycap body -->
+  <rect x="5" y="5" width="54" height="54" rx="12" fill="url(#keyFace)" />
+  <!-- Subtle top highlight bevel -->
+  <rect x="8" y="8" width="48" height="44" rx="9" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5" />
+
+  <!-- Bold iconic Arabic letter "ع" centered cleanly for 16x16 readability -->
+  <text
+    x="32"
+    y="37"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    font-family="IBM Plex Sans Arabic, Arial, sans-serif"
+    font-size="38"
+    font-weight="700"
+    fill="#f8fafc"
+  >ع</text>
+
+  <!-- Glowing mini RGB LED bar at bottom like the keyboard spacebar -->
+  <rect x="19" y="50" width="26" height="3.5" rx="1.75" fill="url(#rgbBorder)" />
+</svg>

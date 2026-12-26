@@ -1,0 +1,6 @@
+{
+  "name": "Clavier Arabe Pro",
+  "description": "لوحة مفاتيح عربية عبر الإنترنت سهلة وسريعة مع مساحات إعلانية جانبية ودعم AZERTY و QWERTY والتشكيل.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
