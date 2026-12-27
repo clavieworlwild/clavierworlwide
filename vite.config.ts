@@ -36,7 +36,7 @@ function generateMultilingualSeoPages(distDir: string) {
 
   const pages = JSON.parse(fs.readFileSync(manifestPath, 'utf-8')) as SeoPageEntry[];
   const baseHtml = fs.readFileSync(indexHtmlPath, 'utf-8');
-  const siteUrl = (process.env.APP_URL || 'https://ais-pre-fushbkch6ziyv3dptgo354-40385072058.europe-west1.run.app').replace(/\/+$/, '');
+  const siteUrl = (process.env.SITE_URL || 'https://clavix.online').replace(/\/+$/, '');
 
   const hreflangTags = [
     ...pages.map(

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ais-pre-fushbkch6ziyv3dptgo354-40385072058.europe-west1.run.app/sitemap.xml
+Sitemap: https://clavix.online/sitemap.xml
